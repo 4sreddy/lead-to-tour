@@ -3,32 +3,36 @@
   "eventType": "FORM_RESPONSE",
   "createdAt": "2026-12-26T16:00:00.000Z",
   "data": {
-    "responseId": "resp_1",
-    "submissionId": "sub_1",
-    "respondentId": "person_1",
-    "formId": "tour_form",
-    "formName": "Schedule a tour",
-    "createdAt": "2026-12-26T16:00:00.000Z",
+    "formName": "Schedule a Tour",
     "fields": [
-      {"key": "q1", "label": "First name", "type": "INPUT_TEXT", "value": "Jordan"},
-      {"key": "q2", "label": "Last name", "type": "INPUT_TEXT", "value": "Example"},
+      {"key": "q1", "label": "First Name", "type": "INPUT_TEXT", "value": "Jordan"},
+      {"key": "q2", "label": "Last Name", "type": "INPUT_TEXT", "value": "Example"},
       {"key": "q3", "label": "Email", "type": "INPUT_EMAIL", "value": "jordan@example.com"},
-      {"key": "q4", "label": "Phone", "type": "INPUT_PHONE_NUMBER", "value": "+12145550123"},
+      {"key": "q4", "label": "Phone Number", "type": "INPUT_PHONE_NUMBER", "value": "+12145550123"},
       {
         "key": "q5",
         "label": "Community",
         "type": "DROPDOWN",
         "value": ["opt_dallas"],
         "options": [
-          {"id": "opt_dallas", "text": "Trinity Flats (Dallas)"},
+          {"id": "opt_dallas", "text": "Trinity Uptown (Dallas)"},
           {"id": "opt_austin", "text": "Cedar Row (Austin)"}
         ]
       },
       {"key": "q6", "label": "Bedrooms", "type": "INPUT_NUMBER", "value": 1},
-      {"key": "q7", "label": "Maximum monthly rent", "type": "INPUT_NUMBER", "value": 1700},
-      {"key": "q8", "label": "Move-in date", "type": "INPUT_DATE", "value": "2027-02-01"},
-      {"key": "q9", "label": "Tour date", "type": "INPUT_DATE", "value": "2027-01-11"},
-      {"key": "q10", "label": "Tour time", "type": "INPUT_TIME", "value": "14:00"}
+      {"key": "q7", "label": "Maximum Monthly Rent", "type": "INPUT_NUMBER", "value": 1700},
+      {"key": "q8", "label": "Move-in Date", "type": "INPUT_DATE", "value": "2027-02-01"},
+      {"key": "q9", "label": "Tour Date", "type": "INPUT_DATE", "value": "2027-01-11"},
+      {
+        "key": "q10",
+        "label": "Tour Time",
+        "type": "DROPDOWN",
+        "value": ["opt_2pm"],
+        "options": [
+          {"id": "opt_10am", "text": "10:00 AM"},
+          {"id": "opt_2pm", "text": "2:00 PM"}
+        ]
+      }
     ]
   }
 }

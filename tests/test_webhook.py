@@ -1,11 +1,10 @@
 import json
-import uuid
 
 import pytest
 from fastapi.testclient import TestClient
-from sqlalchemy import delete, select
+from sqlalchemy import select
 
-from app.database import Base, SessionLocal, engine
+from app.database import SessionLocal
 from app.main import app
 from app.models import WebhookEvent
 from app.security import TALLY_SIGNING_SECRET, sign
@@ -15,13 +14,7 @@ client = TestClient(app)
 
 @pytest.fixture
 def event():
-    """A new event for each test, removed from the database afterwards."""
-    Base.metadata.create_all(engine)
-    event_id = f"test-{uuid.uuid4()}"
-    yield {"eventId": event_id, "eventType": "FORM_RESPONSE", "data": {"fields": []}}
-    with SessionLocal() as session:
-        session.execute(delete(WebhookEvent).where(WebhookEvent.event_id == event_id))
-        session.commit()
+    return {"eventId": "event-1", "eventType": "FORM_RESPONSE", "data": {"fields": []}}
 
 
 def send(event, signature=None):
