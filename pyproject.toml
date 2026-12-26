@@ -1,0 +1,18 @@
+[project]
+name = "lead-to-tour"
+version = "0.1.0"
+description = "Turns apartment tour requests into CRM contacts, calendar bookings and agent alerts"
+readme = "README.md"
+requires-python = ">=3.12"
+dependencies = [
+    "fastapi[standard]>=0.168.5",
+    "httpx>=0.29.0",
+    "psycopg[binary]>=3.3.11",
+    "python-dotenv>=1.2.5",
+    "sqlalchemy>=2.1.10",
+]
+
+[dependency-groups]
+dev = [
+    "pytest>=9.2.0",
+]
